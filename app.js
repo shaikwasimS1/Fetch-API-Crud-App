@@ -1,4 +1,4 @@
-gitconst apiURL="https://6998816fd66520f95f17c29a.mockapi.io/users"
+apiURL="https://6998816fd66520f95f17c29a.mockapi.io/users"
 let editID=null
 let allPost=[]
 
